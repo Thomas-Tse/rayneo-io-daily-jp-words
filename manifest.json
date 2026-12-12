@@ -1,0 +1,12 @@
+{
+  "package": "com.example.dailyjp",
+  "version": "0.7.1+10",
+  "name": "@string/app_name",
+  "lang": "system",
+  "icon": "res/app_icon.svg",
+  "permissions": ["sensors"],
+  "scenes": {
+    "glasses": "always",
+    "phone": "always"
+  }
+}
